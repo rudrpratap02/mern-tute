@@ -5,7 +5,14 @@
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+.hero-section button:hover{
+    transform: rotate(-15deg) scale(1.3);
+    cursor: pointer;
+}
 
+.hero-section button{
+    transition: transform 2s ease-in-out;
+}
 .navbar{
     width: 100%;
    
