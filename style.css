@@ -7,63 +7,181 @@
 
 
 .navbar{
-    min-width: 100%;
-    width: 100dvw;
-    height: 20dvh;
-    display: inline;
-    padding: auto;
-    margin-top: 5%;
-
-    
-    
+    width: 100%;
+   
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    padding: 20px 5%;
+    align-items: center;
 }
 
 .navbar .links{
-    
-    margin-left: 35.4%;
-   
-
+    display: flex;
+    gap: 35px;
+    word-spacing: -.5px;
+   justify-self: center;
+    font-size: 1.1rem;
 }
-
+.navbar .links a{
+    display: flex;
+    
+    text-decoration: none;
+    color: rgb(109, 106, 106) ;
+}
 .navbar svg{
-        margin-top: 10px;
-    margin-left: 5%;
+        display: block;
+        width: 60px;
+        height: auto;
 }
 
 .navbar .username{
-    margin-top: 1%;
-    margin-left: 26%;
-    padding: 10px;
-font-size: 2rem;
-background-color: #ffd5fe;
+    
+    padding: 10px 18px;
+font-size: 1.5rem;
+background-color: #eb910b;
  border-radius: 12px;
+ color: aliceblue;
+ justify-self: end;
+ white-space: nowrap    ;
     
 }
 
 .hero-section {
-    margin-left: 13%;
-    margin-top: 13%;
+    max-width: 1300px;
+    margin: 9% auto 0 auto;
+    padding: 0 5%;
     display: grid;
-    grid-template-columns: 650px   20px;
+    grid-template-columns: 1fr 1fr;   
+    gap: 10px;
 }
 
 .left-div h1{
-    margin-top: 56px;
-    font-size: 48px;
+   
+    max-width: 700vw;   
+    font-size: 2rem;
+}
+.left-div{
+     padding: 9% 10px;
+
 }
 
 .left-div h1 span{
 color: cornflowerblue;
 
 }
+
 .left-div p{
-    width: 50vw;
+    font-size: .8rem;
+    max-width: 70vw;
 }
 
 .left-div button{
-    margin-left: 25px;
+    margin-top: 10px;
     padding: 2%;
     
     font-size: larger;
     border-radius: 13px;
+}
+
+.right-div img{
+    width: 100%;
+    max-width: 420px;               
+    height: auto;
+    display: block;
+    margin-left: auto;
+
+}
+
+
+@media  (max-width: 1024px){
+    .navbar{
+       padding: 2% 10px;
+
+    }   
+    .navbar svg{
+        width: 39px;
+    }
+
+    .navbar .links{
+        gap: 10px;
+    }
+    
+    .navbar .links a{
+        font-size: 0.8rem;
+    }
+
+    .navbar .username{
+        font-size: 1.1rem;
+        padding: 8px 14px;
+    }
+
+    .hero-section{
+        display: flex;
+
+        justify-content: space-between;
+        margin-top: 50px;
+        gap: 50px;
+        
+    }
+
+    .left-div{
+        margin-top: -5%;
+    }
+    .left-div h1{
+        font-size: 24px;
+    }
+
+    .left-div p{
+        margin-top: -3%;
+        font-size: 12px;
+    }
+
+    .left-div button{
+        font-size: 16px;
+    }
+
+    .right-div{
+        max-width: 300px;
+    }
+}
+
+@media (max-width:600px){
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navbar .links{
+        display: none;
+    }
+
+    .navbar svg{
+        width: 30px;
+    }
+
+    .navbar .username {
+        font-size: 0.95rem;      
+        padding: 6px 12px;
+    }
+
+    .hero-section button{
+        
+        padding: 20px 30px;
+        align-self: center;
+    }
+
+    .left-div p{
+
+    }
+
+    .hero-section{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between
+
+    }
+
+    .right-div{
+        align-self: center;
+    }
 }
