@@ -15,6 +15,10 @@
     align-items: center;
 }
 
+.navbar .menu{
+    display: none;
+}
+
 .navbar .links{
     display: flex;
     gap: 35px;
@@ -149,7 +153,63 @@ color: cornflowerblue;
     .navbar{
         display: flex;
         justify-content: space-between;
+        flex-direction: row;
     }
+
+
+    .navbar .menu{
+        display: block;
+        
+    }
+    
+
+    .navbar .menu-list{
+        display: none;
+        top: 0;
+        right: 0;
+        max-width: 300vw;
+        width: 64dvw;
+        height: 100dvh;
+        padding:  10% 10px;
+    }
+
+    .menu-list ul{
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 60dvh;
+        list-style: none;
+        
+    }
+    .menu-list li{
+        margin-top: 5%;
+
+    }
+    .menu-list a{
+        text-decoration: none;
+        color: aliceblue;
+        
+        
+        
+    }
+
+
+    .navbar .menu:focus-within .menu-list{
+        display: block;
+    }
+
+    .menu-list{
+        display:none; 
+        background-color: black;
+        position: fixed;
+        color: aliceblue;
+        z-index: 1000;
+        width: 50vw;
+        height: 100dvw;
+    }
+
 
     .navbar .links{
         display: none;
