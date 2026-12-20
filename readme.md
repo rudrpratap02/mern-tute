@@ -1,0 +1,1 @@
+open indedx.html in live server and inspect it then go to console to get the result
