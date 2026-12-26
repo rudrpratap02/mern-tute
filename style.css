@@ -1,0 +1,29 @@
+#studentCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+
+.cards{
+    background-color: rgb(215, 215, 215);
+    color: rgb(2, 15, 27);
+    border-radius: 12px;
+    padding: 1.25rem;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+#search_section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    padding: 15px;
+}
+
+.search_btn,#search_bar{
+    padding: 10px;
+}
