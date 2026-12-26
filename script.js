@@ -1,34 +1,33 @@
-const divideNumbers = (num1,num2)=>{
-  return new Promise((resolve,reject)=>{
-if(num2 === 0){
-  reject(new Error("division by 0 is not allowed"));
-  return;
-}
-else resolve(num1/num2);
+const redBtn = document.getElementById("red")
+
+redBtn.addEventListener('click', ()=>{
+  redBtn.style.backgroundColor='red';
+})
+const blueBtn = document.getElementById("blue")
+
+blueBtn.addEventListener('click', ()=>{
+  blueBtn.style.backgroundColor='blue';
+})
+const greenBtn = document.getElementById("green")
+
+greenBtn.addEventListener('click', ()=>{
+  greenBtn.style.backgroundColor='green';
+})
+const yellowBtn = document.getElementById("yellow")
+
+yellowBtn.addEventListener('click', ()=>{
+  yellowBtn.style.backgroundColor='yellow';
 })
 
-}
 
+const nameIp = document.getElementById("input-name")
+const greeting = document.querySelector(".name")
+const inputBtn = document.getElementById("greet")
 
-const testCases = [
-  [10, 2],   
-  [9, 4],    
-  [-15, 3],  
-  [0, 5],    
-  [7, 0],    
-  [20, -4]
-]
+inputBtn.addEventListener("click", ()=>{
 
-const runTests = async()=>{
-  for(const[a,b] of testCases){
-    try{
-      const result = await divideNumbers(a,b);
-      console.log(`${a}/${b}=${result}`);
-  
-    }catch(err){
-      console.log(`${a}/${b}=${err}`);
-    }
-  }
-}
+  const value =nameIp.value;
 
-runTests();
+  greeting.textContent = "hello, "+value;
+
+})
